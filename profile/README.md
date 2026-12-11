@@ -5,14 +5,23 @@
 
 ---
 
-## 콘텐츠 목록
+당신만의 관측을 즉시 시작하려면 아래 링크를 클릭하세요
 
-- [Collapse](https://tangle-studio.github.io/Collapse/) — 관측 터미널에 접속하기
-- [Lumen](https://tangle-studio.github.io/book/) — 루멘이 수집한 기억 들여다보기
-- [Tangle-Ops](https://tangle-studio.github.io/Tangle-Ops/) — 플레이하기
-- [CoreHacker](https://tangle-studio.github.io/CoreHacker/) — 플레이하기
-- [Gravity Well](https://tangle-studio.github.io/gravity-well/) — 중력으로 우주 항로를 개척하는 Android 아케이드 게임 · 무료, 광고 없음
-- [The 4th Carriage](https://tangle-studio.github.io/the-4th-carriage/) — 마지막 밤의 열차를 배경으로 한 웹 테이블탑 추리 퍼즐 · 무료, 광고 없음
+### 👉 **[Collapse - 관측 터미널 접속하기](https://tangle-studio.github.io/Collapse/)**
+
+### 👉 **[루멘이 수집한 기억 들여다보기](https://tangle-studio.github.io/book/)**
+
+### 🕹️ **[Tangle-Ops play](https://tangle-studio.github.io/Tangle-Ops/)**
+
+### 🕵️ **[CoreHacker play](https://tangle-studio.github.io/CoreHacker/)**
+
+### 🪐 **[Gravity Well - 우주 중력 항로 개척 아케이드](https://tangle-studio.github.io/gravity-well/)**
+
+Android · 무료 · 광고 없음
+
+### 🚂 **[The 4th Carriage - 마지막 밤의 열차, 테이블탑 추리 퍼즐](https://tangle-studio.github.io/the-4th-carriage/)**
+
+웹 · 무료 · 광고 없음
 
 ---
 ## 🧬 Who We Are
