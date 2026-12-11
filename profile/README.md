@@ -17,11 +17,7 @@
 
 ### 🪐 **[Gravity Well - 우주 중력 항로 개척 아케이드](https://tangle-studio.github.io/gravity-well/)**
 
-Android · 무료 · 광고 없음
-
 ### 🚂 **[The 4th Carriage - 마지막 밤의 열차, 테이블탑 추리 퍼즐](https://tangle-studio.github.io/the-4th-carriage/)**
-
-웹 · 무료 · 광고 없음
 
 ---
 ## 🧬 Who We Are
