@@ -9,7 +9,7 @@
 
 ### 👉 **[Collapse - 관측 터미널 접속하기](https://tangle-studio.github.io/Collapse/)**
 
-### 📖 **[Tangle Studio 소설 서가](https://tangle-studio.github.io/fiction/)**
+### 📖 **[Tangle Studio 서가](https://tangle-studio.github.io/fiction/)**
 
 ### 👉 **[루멘이 수집한 기억 들여다보기](https://tangle-studio.github.io/book/)**
 
